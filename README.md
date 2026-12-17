@@ -63,9 +63,9 @@ Two complementary questions are answered:
 
 - **Frontend:** React, TypeScript, Tailwind CSS, shadcn/ui, Framer Motion, Recharts
 - **Computer vision:** MediaPipe Face Landmarker (in-browser), Canvas API, Web Crypto API
-- **Backend:** Lovable Cloud / Supabase (auth, database, storage, edge functions)
+- **Backend:** Supabase FireBase (auth, database, storage, edge functions)
 - **AI:** vision-capable model via edge function; streaming chatbot
-- **Built with:** [Lovable](https://lovable.dev)
+
 
 ## 🚀 Getting Started
 
@@ -120,15 +120,15 @@ We want to be upfront about what Ethos can and cannot do:
 ## 👥 Team
 
 | Name | Role |
-|---|---|
-| [Your Name] | [Role] |
-| [Teammate] | [Role] |
+|Sahithi|AI/ML Lead|
+|Charani| BackEnd|
+|Akhila |FrontEnd |
 
-Built for **[Hackathon Name]** at [College / Organiser], [Month Year].
+Built for **WoxHack** at Woxsen University, December 2026.
 
 ## 📄 License
 
-Released under the [MIT License](LICENSE).
+Released under the NO LICENSE 
 
 ---
 
