@@ -87,12 +87,6 @@ npm run dev
 
 > Camera features require HTTPS or `localhost`.
 
-## 📷 Screenshots
-
-| Landing | Analysis Dashboard | Live Liveness Check |
-|---|---|---|
-| ![Landing](docs/landing.png) | ![Dashboard](docs/dashboard.png) | ![Webcam](docs/webcam.png) |
-
 ## ⚠️ Limitations
 
 We want to be upfront about what Ethos can and cannot do:
